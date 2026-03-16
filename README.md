@@ -5,8 +5,7 @@ Build and play. SportsScheduler is a web app for organizing casual sport session
 ### Live App
 - URL: `https://sportsschedular-1v6v.onrender.com/`
 
-### Demo Video
-- Link: `https://youtu.be/sgYWH2WrrTA?si=VOgCxNOKL1AVLPCB`
+
 
 ### Screenshots
 Add images to the repo (e.g., `docs/screenshots/`) and reference them below.
